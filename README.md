@@ -16,8 +16,9 @@ Final-year B.E. Electronics and Communication Engineering student at Panimalar E
 - [Vendor Dashboard Prototype](https://github.com/sharmilasharmila13159-wq/vendor-dashboard-prototype): React and TypeScript front end
 
 ## Experience
+- Embedded Software Systems Intern, vTitan Corporation Pvt Ltd (Dec 2026 )
 - Python Developer Intern, TechNex (Aug 2025)
-- Python Full Stack Development, Pantech Solution (Dec 2024)
+- Python Full Stack Development Intern , Pantech Solution (Dec 2024)
 
 ## Achievements
 - First Prize, Paper Presentation at Evolix'26 (Vel Tech)
