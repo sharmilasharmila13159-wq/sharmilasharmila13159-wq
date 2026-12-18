@@ -1,6 +1,6 @@
 # Hi, I'm Sharmila 👋
 
-Final-year B.E. Electronics and Communication Engineering student at Panimalar Engineering College (CGPA 8.86), building embedded systems and software projects. I'm looking for an entry-level embedded software or software engineer role.
+Final-year B.E. Electronics and Communication Engineering student at Panimalar Engineering College (CGPA 8.91), building embedded systems and software projects. I'm looking for an entry-level embedded software or software engineer role.
 
 ## Skills
 - **Languages:** Embedded C, Java, Python, SQL
